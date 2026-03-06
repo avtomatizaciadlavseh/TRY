@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Уроки — Hanzi Quest</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+</head>
+<body>
+  <header class="topbar glass">
+    <a class="logo" href="../index.html">🐉 Hanzi Quest</a>
+    <nav>
+      <a class="active" href="lessons.html">Уроки</a>
+      <a href="characters.html">Письмо</a>
+      <a href="culture.html">Культура</a>
+      <a href="register.html">Профиль</a>
+    </nav>
+  </header>
+
+  <main class="section-padded">
+    <section class="glass card">
+      <h1>Геймифицированные уроки</h1>
+      <div class="progress-wrap">
+        <div id="xpBar" class="xp-bar"></div>
+      </div>
+      <p id="xpLabel">XP: 0 / 300</p>
+    </section>
+
+    <section class="grid-2 lesson-grid" id="lessonGrid"></section>
+
+    <section class="glass card" id="quizSection">
+      <h2>Мини-игра: угадай тон</h2>
+      <p>Слово <strong>ma</strong> с 3-м тоном означает:</p>
+      <div class="quiz-options" id="toneQuiz"></div>
+      <p id="quizFeedback" class="muted"></p>
+    </section>
+  </main>
+
+  <script src="../scripts/data.js"></script>
+  <script src="../scripts/common.js"></script>
+  <script src="../scripts/lessons.js"></script>
+</body>
+</html>
