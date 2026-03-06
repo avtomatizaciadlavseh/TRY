@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регистрация — Hanzi Quest</title>
+  <link rel="stylesheet" href="../styles/main.css" />
+</head>
+<body>
+  <header class="topbar glass">
+    <a class="logo" href="../index.html">🐉 Hanzi Quest</a>
+    <nav>
+      <a href="lessons.html">Уроки</a>
+      <a href="characters.html">Письмо</a>
+      <a href="culture.html">Культура</a>
+    </nav>
+  </header>
+
+  <main class="section-padded">
+    <section class="card glass registration-layout">
+      <div>
+        <h1>Создай профиль героя</h1>
+        <p class="muted">Выбери имя, цель и аниме-аватара-животное. Он будет сопровождать тебя в каждом уроке и напоминать о квестах.</p>
+        <form id="registerForm">
+          <label>Никнейм
+            <input type="text" id="nickname" required placeholder="Например, NeoLearner" />
+          </label>
+          <label>Цель
+            <select id="goal">
+              <option>Путешествия и жизнь в Китае</option>
+              <option>Работа и бизнес-коммуникация</option>
+              <option>Учеба и HSK</option>
+              <option>Культура и медиа</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Сохранить и начать</button>
+        </form>
+      </div>
+
+      <div>
+        <h2>Выбери аватара</h2>
+        <div id="avatarGrid" class="avatar-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../scripts/data.js"></script>
+  <script src="../scripts/common.js"></script>
+  <script src="../scripts/register.js"></script>
+</body>
+</html>
